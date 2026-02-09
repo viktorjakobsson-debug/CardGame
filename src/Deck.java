@@ -27,5 +27,23 @@ public class Deck {
         }
     }
 
-    
+    public Card drawCard() {
+        if (cards.isEmpty()) {
+            return null;
+        }
+        Card remove = cards.remove(cards.size() - 1);
+        return remove;
+    }
+
+    public int cardsRemaining() {
+        int size = cards.size();
+        return size;
+    }
+
+    public void printDeck() {
+        for (int i = 0; i < cards.size(); i++) {
+            Card c = cards.get(i);
+            System.out.println(c);
+        }
+    }
 }
